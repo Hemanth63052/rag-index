@@ -1,0 +1,21 @@
+# AWS SDK for Python
+boto3>=1.26.0
+
+# Environment variable management
+python-dotenv>=0.21.0
+pydantic-settings>=2.9.0
+pydantic>=2.9.0
+
+#PDF processing
+pyMuPDF>=1.26.4
+pytesseract>=0.3.13
+opencv-python>=4.12.0.88
+
+
+#DOCX OCR processing
+python-docx>=0.8.11
+beautifulsoup4>=4.12.2
+
+
+#Markdown processing
+markdown>=3.4.3
